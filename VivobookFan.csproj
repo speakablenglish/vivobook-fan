@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-arm64</RuntimeIdentifier>
+    <UseWindowsForms>true</UseWindowsForms>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <DebugType>none</DebugType>
+    <ApplicationIcon>VivobookFan.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Translations.txt" LogicalName="VivobookFan.Translations" />
+    <EmbeddedResource Include="vivobook-s15-snapdragon-cutaway.png" LogicalName="VivobookFan.Laptop" />
+    <EmbeddedResource Include="VivobookFan.ico" LogicalName="VivobookFan.Icon" />
+  </ItemGroup>
+</Project>
