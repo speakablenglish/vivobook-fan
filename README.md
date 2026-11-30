@@ -9,7 +9,7 @@ Windows 11 ARM64 utility for monitoring and controlling the two fans in the ASUS
 
 ## Screenshots
 
-The screenshots show the Polish interface with sample readings.
+The screenshots show sample readings.
 
 ![Main dashboard showing the laptop illustration, fan speeds, temperature readings, and cooling controls](docs/images/dashboard.png)
 
