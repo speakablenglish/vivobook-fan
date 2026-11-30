@@ -7,6 +7,14 @@ Windows 11 ARM64 utility for monitoring and controlling the two fans in the ASUS
 1. Install the [Microsoft .NET 9 Desktop Runtime for Windows ARM64](https://dotnet.microsoft.com/en-us/download/dotnet/9.0).
 2. Download `VivobookFan-ARM64.exe` from the [latest GitHub release](https://github.com/speakablenglish/vivobook-fan/releases/latest) and run it. The executable is unsigned.
 
+## Screenshots
+
+The screenshots show the Polish interface with sample readings.
+
+![Main dashboard showing the laptop illustration, fan speeds, temperature readings, and cooling controls](docs/images/dashboard.png)
+
+![Compact layout with separate controls for the left and right fans](docs/images/manual-controls.png)
+
 ## Compatibility and controls
 
 - Independent fan control requires model **S5507QAD** and BIOS **S5507QAD.368**. Check the model and BIOS version in Windows System Information (`msinfo32`).
